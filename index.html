@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI College Helpdesk - Karnavati University</title>
+<style>
+body{font-family:Arial;background:#f0f2f5;display:flex;justify-content:center;padding:20px}
+.box{background:white;width:450px;padding:20px;border-radius:15px;text-align:center}
+input{width:70%;padding:10px}
+button{padding:10px 15px;background:#0b3d91;color:white;border:none;cursor:pointer}
+#ans{margin-top:15px;background:#e8f0fe;padding:15px;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>🎓 AI College Helpdesk</h2>
+<p>Karnavati University, Gandhinagar</p>
+<p>Ask your college-related questions</p>
+<input id="q" placeholder="e.g. What is fees for B.Tech?">
+<button onclick="ask()">Send</button>
+<div id="ans">Hello! Ask me about Karnavati University - courses, fees, admission, exams, location.</div>
+</div>
+
+<script>
+function ask(){
+let q = document.getElementById("q").value.toLowerCase();
+let a = "";
+
+if(q.includes("karnavati") || q.includes("college") || q.includes("university") || q.includes("about")){
+a = "Karnavati University is a private university in Uvarsad, Gandhinagar, Gujarat. Established in 2017, UGC approved, NAAC A+ accredited. It has schools like UID for Design, UIT for Engineering, UIM for Management, USL for Law, and School of Dentistry.";
+}
+else if(q.includes("course") || q.includes("b.tech") || q.includes("bdes") || q.includes("bba") || q.includes("mba") || q.includes("study")){
+a = "Popular courses at Karnavati: B.Tech CSE (AI, Cyber Security, Data Science), B.Des (Product, Fashion, Communication Design), BBA Hons, MBA, BA LLB Hons, BBA LLB Hons, B.Sc, B.Com Hons, BDS, and PhD.";
+}
+else if(q.includes("fee") || q.includes("fees") || q.includes("cost")){
+a = "Approx Fees: B.Tech - Rs 1,66,000 to Rs 2,75,000 per year. B.Des - Rs 5,50,000 to Rs 6,00,000 per year. BBA Hons - Rs 2,45,000 per year onwards. MBA - Rs 2,20,000 per year onwards. Law (BA LLB / BBA LLB) - approx Rs 2,60,000 per year. Please check karnavatiuniversity.edu.in for latest fees.";
+}
+else if(q.includes("admission") || q.includes("apply") || q.includes("entrance") || q.includes("exam for admission")){
+a = "Admission: Apply online on karnavatiuniversity.edu.in. Exams accepted: JEE Main / GUJCET / KUAT for B.Tech, UID-DAT for Design, CLAT / KUAT for Law, CAT / CMAT / KUAT for MBA. Then Personal Interview.";
+}
+else if(q.includes("exam") || q.includes("timetable") || q.includes("result")){
+a = "Exams are conducted semester-wise. Timetable and results are announced on the student portal and by your school (UIT / UID / UIM / USL). Contact your faculty for exact dates.";
+}
+else if(q.includes("location") || q.includes("address") || q.includes("where")){
+a = "Karnavati University is located at Uvarsad, Gandhinagar, Gujarat - between Ahmedabad and Gandhinagar. Campus is 33 acres.";
+}
+else if(q.includes("hostel") || q.includes("placement") || q.includes("package")){
+a = "Karnavati has hostel facilities and placement support. Median package is around Rs 3.89 LPA for UG and Rs 6.45 LPA for PG as per NIRF report. Highest package for Design goes much higher.";
+}
+else if(q.includes("hi") || q.includes("hello") || q.includes("hey")){
+a = "Hello! I am your Karnavati University Helpdesk. Ask me about courses, fees, admission or exams.";
+}
+else{
+a = "Sorry, I don't have this information. Please contact Karnavati University office or visit karnavatiuniversity.edu.in";
+}
+document.getElementById("ans").innerText = a;
+}
+</script>
+</body>
+</html>
